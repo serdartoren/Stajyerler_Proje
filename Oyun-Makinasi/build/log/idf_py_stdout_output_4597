@@ -1,0 +1,78 @@
+-- Existing sdkconfig '/home/ben/Desktop/Oyun-Makinasi/sdkconfig' renamed to '/home/ben/Desktop/Oyun-Makinasi/sdkconfig.old'.
+-- Found Git: /usr/bin/git (found version "2.34.1") 
+-- The C compiler identification is GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/ben/.espressif/tools/xtensa-esp32-elf/esp-12.2.0_20230208/xtensa-esp32-elf/bin/xtensa-esp32-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/ben/.espressif/tools/xtensa-esp32-elf/esp-12.2.0_20230208/xtensa-esp32-elf/bin/xtensa-esp32-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/ben/.espressif/tools/xtensa-esp32-elf/esp-12.2.0_20230208/xtensa-esp32-elf/bin/xtensa-esp32-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building ESP-IDF components for target esp32
+NOTICE: Using component placed at /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port for dependency "espressif/esp_lvgl_port"(introduced by component "espressif/esp_wrover_kit")
+NOTICE: Using component placed at /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit for dependency "espressif/esp_wrover_kit", specified in /home/ben/Desktop/Oyun-Makinasi/main/idf_component.yml
+NOTICE: Using component placed at /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port for dependency "espressif/esp_lvgl_port"(introduced by component "espressif/esp_wrover_kit"), specified in /home/ben/Desktop/Oyun-Makinasi/main/idf_component.yml
+NOTICE: Using component placed at /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port for dependency "espressif/esp_lvgl_port", specified in /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit/idf_component.yml
+NOTICE: 
+Following dependencies have new versions available:
+Dependency "espressif/esp-cryptoauthlib": "3.5.1~3" -> "3.7.7~3"
+Dependency "espressif/esp_websocket_client": "1.2.2" -> "1.5.0"
+Consider running "idf.py update-dependencies" to update your lock file.
+NOTICE: Processing 10 dependencies:
+NOTICE: [1/10] espressif/button (3.5.0)
+NOTICE: [2/10] espressif/cmake_utilities (0.5.3)
+NOTICE: [3/10] espressif/esp-cryptoauthlib (3.5.1~3)
+NOTICE: [4/10] espressif/esp_lcd_touch (1.1.2)
+NOTICE: [5/10] espressif/esp_lcd_touch_ft5x06 (1.0.0)
+NOTICE: [6/10] espressif/esp_lvgl_port (1.4.0) (/home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port)
+NOTICE: [7/10] espressif/esp_websocket_client (1.2.2)
+NOTICE: [8/10] espressif/esp_wrover_kit (1.5.0~2) (/home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit)
+NOTICE: [9/10] lvgl/lvgl (8.4.0)
+NOTICE: [10/10] idf (5.1.6)
+-- Project sdkconfig file /home/ben/Desktop/Oyun-Makinasi/sdkconfig
+Loading defaults file /home/ben/Desktop/Oyun-Makinasi/sdkconfig.defaults...
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of time_t
+-- Check size of time_t - done
+-- Found Python3: /home/ben/.espressif/python_env/idf5.1_py3.10_env/bin/python (found version "3.10.12") found components: Interpreter 
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - no
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Could NOT find Threads (missing: Threads_FOUND) 
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "__UI_PROJECT_NAME__" version: 8f7261c-dirty
+-- Adding linker script /home/ben/Desktop/Oyun-Makinasi/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-funcs.ld
+-- Adding linker script /home/ben/esp/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- BUTTON: 3.5.0
+-- Components: DFRobotDFPlayerMini app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_coex esp_common esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_system esp_timer esp_wifi espcoredump espressif__button espressif__cmake_utilities espressif__esp-cryptoauthlib espressif__esp_lcd_touch espressif__esp_lcd_touch_ft5x06 espressif__esp_lvgl_port espressif__esp_websocket_client espressif__esp_wrover_kit esptool_py fatfs freertos hal heap http_parser id_nesnesi idf_test ieee802154 json log lvgl__lvgl lwip main mbedtls mqtt newlib nvs_flash openthread partition_table perfmon protobuf-c protocol_examples_common protocomm pthread sdmmc soc spi_flash spiffs tcp_transport ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /home/ben/Desktop/Oyun-Makinasi/components/DFRobotDFPlayerMini /home/ben/esp/esp-idf/components/app_trace /home/ben/esp/esp-idf/components/app_update /home/ben/esp/esp-idf/components/bootloader /home/ben/esp/esp-idf/components/bootloader_support /home/ben/esp/esp-idf/components/bt /home/ben/esp/esp-idf/components/cmock /home/ben/esp/esp-idf/components/console /home/ben/esp/esp-idf/components/cxx /home/ben/esp/esp-idf/components/driver /home/ben/esp/esp-idf/components/efuse /home/ben/esp/esp-idf/components/esp-tls /home/ben/esp/esp-idf/components/esp_adc /home/ben/esp/esp-idf/components/esp_app_format /home/ben/esp/esp-idf/components/esp_coex /home/ben/esp/esp-idf/components/esp_common /home/ben/esp/esp-idf/components/esp_eth /home/ben/esp/esp-idf/components/esp_event /home/ben/esp/esp-idf/components/esp_gdbstub /home/ben/esp/esp-idf/components/esp_hid /home/ben/esp/esp-idf/components/esp_http_client /home/ben/esp/esp-idf/components/esp_http_server /home/ben/esp/esp-idf/components/esp_https_ota /home/ben/esp/esp-idf/components/esp_https_server /home/ben/esp/esp-idf/components/esp_hw_support /home/ben/esp/esp-idf/components/esp_lcd /home/ben/esp/esp-idf/components/esp_local_ctrl /home/ben/esp/esp-idf/components/esp_mm /home/ben/esp/esp-idf/components/esp_netif /home/ben/esp/esp-idf/components/esp_netif_stack /home/ben/esp/esp-idf/components/esp_partition /home/ben/esp/esp-idf/components/esp_phy /home/ben/esp/esp-idf/components/esp_pm /home/ben/esp/esp-idf/components/esp_psram /home/ben/esp/esp-idf/components/esp_ringbuf /home/ben/esp/esp-idf/components/esp_rom /home/ben/esp/esp-idf/components/esp_system /home/ben/esp/esp-idf/components/esp_timer /home/ben/esp/esp-idf/components/esp_wifi /home/ben/esp/esp-idf/components/espcoredump /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__button /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__cmake_utilities /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp-cryptoauthlib /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_lcd_touch /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_lcd_touch_ft5x06 /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port /home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_websocket_client /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit /home/ben/esp/esp-idf/components/esptool_py /home/ben/esp/esp-idf/components/fatfs /home/ben/esp/esp-idf/components/freertos /home/ben/esp/esp-idf/components/hal /home/ben/esp/esp-idf/components/heap /home/ben/esp/esp-idf/components/http_parser /home/ben/Desktop/Oyun-Makinasi/components/id_nesnesi /home/ben/esp/esp-idf/components/idf_test /home/ben/esp/esp-idf/components/ieee802154 /home/ben/esp/esp-idf/components/json /home/ben/esp/esp-idf/components/log /home/ben/Desktop/Oyun-Makinasi/managed_components/lvgl__lvgl /home/ben/esp/esp-idf/components/lwip /home/ben/Desktop/Oyun-Makinasi/main /home/ben/esp/esp-idf/components/mbedtls /home/ben/esp/esp-idf/components/mqtt /home/ben/esp/esp-idf/components/newlib /home/ben/esp/esp-idf/components/nvs_flash /home/ben/esp/esp-idf/components/openthread /home/ben/esp/esp-idf/components/partition_table /home/ben/esp/esp-idf/components/perfmon /home/ben/esp/esp-idf/components/protobuf-c /home/ben/Desktop/Oyun-Makinasi/components/protocol_examples_common /home/ben/esp/esp-idf/components/protocomm /home/ben/esp/esp-idf/components/pthread /home/ben/esp/esp-idf/components/sdmmc /home/ben/esp/esp-idf/components/soc /home/ben/esp/esp-idf/components/spi_flash /home/ben/esp/esp-idf/components/spiffs /home/ben/esp/esp-idf/components/tcp_transport /home/ben/esp/esp-idf/components/ulp /home/ben/esp/esp-idf/components/unity /home/ben/esp/esp-idf/components/usb /home/ben/esp/esp-idf/components/vfs /home/ben/esp/esp-idf/components/wear_levelling /home/ben/esp/esp-idf/components/wifi_provisioning /home/ben/esp/esp-idf/components/wpa_supplicant /home/ben/esp/esp-idf/components/xtensa
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ben/Desktop/Oyun-Makinasi/build

@@ -1,0 +1,112 @@
+[1/32] Performing build step for 'bootloader'
+[1/1] cd /home/ben/Desktop/Oyun-Makinasi/build/bootloader/esp-idf/esptool_py && /home/ben/.espressif/python_env/idf5.1_py3.10_env/bin/python /home/ben/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/ben/Desktop/Oyun-Makinasi/build/bootloader/bootloader.bin
+Bootloader binary size 0x68d0 bytes. 0x730 bytes (6%) free.
+[2/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_img_eth_png.c.obj
+[3/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/components/ui_comp_banka_buton.c.obj
+[4/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/components/ui_comp.c.obj
+[5/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_img_pos_png.c.obj
+[6/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_img_xrp_png.c.obj
+[7/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_isaret_png.c.obj
+[8/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_isbankdlogo_png.c.obj
+[9/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_link_50_png.c.obj
+[10/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_logo2_png.c.obj
+[11/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_ok_png.c.obj
+[12/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_soru_isareti_png.c.obj
+[13/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_img_qr_png.c.obj
+[14/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_wifi_png.c.obj
+[15/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_yapikredi_logo_png.c.obj
+[16/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/screens/ui_Ana_Ekran.c.obj
+[17/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_tempsnip2_png.c.obj
+[18/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/screens/ui_Hata_Ekrani.c.obj
+[19/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/screens/ui_Onay_Ekrani.c.obj
+[20/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_qr_kod_png.c.obj
+[21/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/images/ui_img_logo_png.c.obj
+[22/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/screens/ui_Islem_Ekrani.c.obj
+[23/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui.c.obj
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c: In function 'ui_event_Button3':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c:464:16: warning: unused variable 'target' [-Wunused-variable]
+  464 |     lv_obj_t * target = lv_event_get_target(e);
+      |                ^~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c: In function 'ui_event_Button2':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c:473:16: warning: unused variable 'target' [-Wunused-variable]
+  473 |     lv_obj_t * target = lv_event_get_target(e);
+      |                ^~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c: In function 'ui_event_Button4':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c:482:16: warning: unused variable 'target' [-Wunused-variable]
+  482 |     lv_obj_t * target = lv_event_get_target(e);
+      |                ^~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c: In function 'ui_event_Onay_Ekrani':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c:490:16: warning: unused variable 'target' [-Wunused-variable]
+  490 |     lv_obj_t * target = lv_event_get_target(e);
+      |                ^~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c: In function 'ui_event_Hata_Ekrani':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui.c:498:16: warning: unused variable 'target' [-Wunused-variable]
+  498 |     lv_obj_t * target = lv_event_get_target(e);
+      |                ^~~~~~
+[24/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_helpers.c.obj
+[25/30] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_events.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_events.c.obj 
+/home/ben/.espressif/tools/xtensa-esp32-elf/esp-12.2.0_20230208/xtensa-esp32-elf/bin/xtensa-esp32-elf-gcc -DESP_PLATFORM -DIDF_VER=\"v5.1.6-656-gc6b1ae4d7a-dirty\" -DLV_CONF_INCLUDE_SIMPLE -DMBEDTLS_CONFIG_FILE=\"mbedtls/esp_config.h\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/ben/Desktop/Oyun-Makinasi/build/config -I/home/ben/Desktop/Oyun-Makinasi/main -I/home/ben/Desktop/Oyun-Makinasi/main/ui -I/home/ben/esp/esp-idf/components/newlib/platform_include -I/home/ben/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/ben/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/ben/esp/esp-idf/components/freertos/esp_additions/include/freertos -I/home/ben/esp/esp-idf/components/freertos/esp_additions/include -I/home/ben/esp/esp-idf/components/freertos/esp_additions/arch/xtensa/include -I/home/ben/esp/esp-idf/components/esp_hw_support/include -I/home/ben/esp/esp-idf/components/esp_hw_support/include/soc -I/home/ben/esp/esp-idf/components/esp_hw_support/include/soc/esp32 -I/home/ben/esp/esp-idf/components/esp_hw_support/port/esp32/. -I/home/ben/esp/esp-idf/components/heap/include -I/home/ben/esp/esp-idf/components/log/include -I/home/ben/esp/esp-idf/components/soc/include -I/home/ben/esp/esp-idf/components/soc/esp32 -I/home/ben/esp/esp-idf/components/soc/esp32/include -I/home/ben/esp/esp-idf/components/hal/esp32/include -I/home/ben/esp/esp-idf/components/hal/include -I/home/ben/esp/esp-idf/components/hal/platform_port/include -I/home/ben/esp/esp-idf/components/esp_rom/include -I/home/ben/esp/esp-idf/components/esp_rom/include/esp32 -I/home/ben/esp/esp-idf/components/esp_rom/esp32 -I/home/ben/esp/esp-idf/components/esp_common/include -I/home/ben/esp/esp-idf/components/esp_system/include -I/home/ben/esp/esp-idf/components/esp_system/port/soc -I/home/ben/esp/esp-idf/components/esp_system/port/include/private -I/home/ben/esp/esp-idf/components/xtensa/include -I/home/ben/esp/esp-idf/components/xtensa/esp32/include -I/home/ben/esp/esp-idf/components/lwip/include -I/home/ben/esp/esp-idf/components/lwip/include/apps -I/home/ben/esp/esp-idf/components/lwip/include/apps/sntp -I/home/ben/esp/esp-idf/components/lwip/lwip/src/include -I/home/ben/esp/esp-idf/components/lwip/port/include -I/home/ben/esp/esp-idf/components/lwip/port/freertos/include -I/home/ben/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/ben/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/ben/esp/esp-idf/components/driver/include -I/home/ben/esp/esp-idf/components/driver/deprecated -I/home/ben/esp/esp-idf/components/driver/analog_comparator/include -I/home/ben/esp/esp-idf/components/driver/dac/include -I/home/ben/esp/esp-idf/components/driver/gpio/include -I/home/ben/esp/esp-idf/components/driver/gptimer/include -I/home/ben/esp/esp-idf/components/driver/i2c/include -I/home/ben/esp/esp-idf/components/driver/i2s/include -I/home/ben/esp/esp-idf/components/driver/ledc/include -I/home/ben/esp/esp-idf/components/driver/mcpwm/include -I/home/ben/esp/esp-idf/components/driver/parlio/include -I/home/ben/esp/esp-idf/components/driver/pcnt/include -I/home/ben/esp/esp-idf/components/driver/rmt/include -I/home/ben/esp/esp-idf/components/driver/sdio_slave/include -I/home/ben/esp/esp-idf/components/driver/sdmmc/include -I/home/ben/esp/esp-idf/components/driver/sigma_delta/include -I/home/ben/esp/esp-idf/components/driver/spi/include -I/home/ben/esp/esp-idf/components/driver/temperature_sensor/include -I/home/ben/esp/esp-idf/components/driver/touch_sensor/include -I/home/ben/esp/esp-idf/components/driver/twai/include -I/home/ben/esp/esp-idf/components/driver/uart/include -I/home/ben/esp/esp-idf/components/driver/usb_serial_jtag/include -I/home/ben/esp/esp-idf/components/driver/touch_sensor/esp32/include -I/home/ben/esp/esp-idf/components/esp_pm/include -I/home/ben/esp/esp-idf/components/esp_ringbuf/include -I/home/ben/esp/esp-idf/components/esp_wifi/include -I/home/ben/esp/esp-idf/components/esp_wifi/wifi_apps/include -I/home/ben/esp/esp-idf/components/esp_event/include -I/home/ben/esp/esp-idf/components/esp_phy/include -I/home/ben/esp/esp-idf/components/esp_phy/esp32/include -I/home/ben/esp/esp-idf/components/esp_netif/include -I/home/ben/Desktop/Oyun-Makinasi/components/DFRobotDFPlayerMini -I/home/ben/esp/esp-idf/components/json/cJSON -I/home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_lcd_touch_ft5x06/include -I/home/ben/esp/esp-idf/components/esp_lcd/include -I/home/ben/esp/esp-idf/components/esp_lcd/interface -I/home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_lcd_touch/include -I/home/ben/esp/esp-idf/components/nvs_flash/include -I/home/ben/esp/esp-idf/components/esp_partition/include -I/home/ben/esp/esp-idf/components/spi_flash/include -I/home/ben/esp/esp-idf/components/esp_http_client/include -I/home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__esp_websocket_client/include -I/home/ben/esp/esp-idf/components/esp-tls -I/home/ben/esp/esp-idf/components/esp-tls/esp-tls-crypto -I/home/ben/esp/esp-idf/components/mbedtls/port/include -I/home/ben/esp/esp-idf/components/mbedtls/mbedtls/include -I/home/ben/esp/esp-idf/components/mbedtls/mbedtls/library -I/home/ben/esp/esp-idf/components/mbedtls/esp_crt_bundle/include -I/home/ben/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/everest/include -I/home/ben/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m -I/home/ben/esp/esp-idf/components/mbedtls/mbedtls/3rdparty/p256-m/p256-m -I/home/ben/esp/esp-idf/components/tcp_transport/include -I/home/ben/esp/esp-idf/components/esp_timer/include -I/home/ben/esp/esp-idf/components/http_parser -I/home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit/include -I/home/ben/Desktop/Oyun-Makinasi/managed_components/espressif__button/include -I/home/ben/esp/esp-idf/components/esp_adc/include -I/home/ben/esp/esp-idf/components/esp_adc/interface -I/home/ben/esp/esp-idf/components/esp_adc/esp32/include -I/home/ben/esp/esp-idf/components/esp_adc/deprecated/include -I/home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port/include -I/home/ben/Desktop/Oyun-Makinasi/managed_components/lvgl__lvgl -I/home/ben/Desktop/Oyun-Makinasi/managed_components/lvgl__lvgl/src -I/home/ben/Desktop/Oyun-Makinasi/managed_components -I/home/ben/Desktop/Oyun-Makinasi/managed_components/lvgl__lvgl/examples -I/home/ben/Desktop/Oyun-Makinasi/managed_components/lvgl__lvgl/demos -mlongcalls -Wno-frame-address  -Wno-format -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Og -fmacro-prefix-map=/home/ben/Desktop/Oyun-Makinasi=. -fmacro-prefix-map=/home/ben/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -DconfigENABLE_FREERTOS_DEBUG_OCDAWARE=1 -std=gnu17 -Wno-old-style-declaration -DBUTTON_VER_MAJOR=3 -DBUTTON_VER_MINOR=5 -DBUTTON_VER_PATCH=0 -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_events.c.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_events.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/ui/ui_events.c.obj -c /home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:33:8: error: unknown type name 'odeme_akis_t'
+   33 | extern odeme_akis_t odeme_akisi;
+      |        ^~~~~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: In function 'timerCallback':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:53:17: error: implicit declaration of function 'bib' [-Werror=implicit-function-declaration]
+   53 |                 bib(NULL);
+      |                 ^~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:54:36: error: 'ui_POS_S1' undeclared (first use in this function)
+   54 |                 _ui_screen_change(&ui_POS_S1, LV_SCR_LOAD_ANIM_FADE_ON, 500, 0, &ui_POS_S1_screen_init);
+      |                                    ^~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:54:36: note: each undeclared identifier is reported only once for each function it appears in
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:54:82: error: 'ui_POS_S1_screen_init' undeclared (first use in this function); did you mean 'ui_Ana_Ekran_screen_init'?
+   54 |                 _ui_screen_change(&ui_POS_S1, LV_SCR_LOAD_ANIM_FADE_ON, 500, 0, &ui_POS_S1_screen_init);
+      |                                                                                  ^~~~~~~~~~~~~~~~~~~~~
+      |                                                                                  ui_Ana_Ekran_screen_init
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: In function 'QR_Olustur':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:89:23: error: request for member 'otomat_fiyat_verdi_mi' in something not a structure or union
+   89 |         if(odeme_akisi.otomat_fiyat_verdi_mi==Verdi)
+      |                       ^
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:89:47: error: 'Verdi' undeclared (first use in this function)
+   89 |         if(odeme_akisi.otomat_fiyat_verdi_mi==Verdi)
+      |                                               ^~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:97:40: error: 'ui_Label_Amount_Pirce2' undeclared (first use in this function)
+   97 |                 _ui_label_set_property(ui_Label_Amount_Pirce2, _UI_LABEL_PROPERTY_TEXT, "--.-- tl");
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:98:28: error: request for member 'steps' in something not a structure or union
+   98 |                 odeme_akisi.steps=2;
+      |                            ^
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: At top level:
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:102:6: warning: conflicting types for 'bib'; have 'void(lv_event_t *)' {aka 'void(struct _lv_event_t *)'}
+  102 | void bib(lv_event_t *e)
+      |      ^~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:53:17: note: previous implicit declaration of 'bib' with type 'void(lv_event_t *)' {aka 'void(struct _lv_event_t *)'}
+   53 |                 bib(NULL);
+      |                 ^~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: In function 'Reset_everything':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:159:20: error: request for member 'steps' in something not a structure or union
+  159 |         odeme_akisi.steps=0;
+      |                    ^
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: In function 'Link_Akis':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:206:28: error: 'ui_POS_S4' undeclared (first use in this function)
+  206 |         _ui_screen_change(&ui_POS_S4, LV_SCR_LOAD_ANIM_FADE_ON, 500, 0, &ui_POS_S4_screen_init);
+      |                            ^~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:206:74: error: 'ui_POS_S4_screen_init' undeclared (first use in this function); did you mean 'ui_Ana_Ekran_screen_init'?
+  206 |         _ui_screen_change(&ui_POS_S4, LV_SCR_LOAD_ANIM_FADE_ON, 500, 0, &ui_POS_S4_screen_init);
+      |                                                                          ^~~~~~~~~~~~~~~~~~~~~
+      |                                                                          ui_Ana_Ekran_screen_init
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: In function 'fiyat_al':
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:212:9: error: implicit declaration of function 'odeme_akisini_temizle' [-Werror=implicit-function-declaration]
+  212 |         odeme_akisini_temizle(&odeme_akisi);
+      |         ^~~~~~~~~~~~~~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:217:21: error: 'CARD_SWIPE' undeclared (first use in this function)
+  217 |         int data2 = CARD_SWIPE;
+      |                     ^~~~~~~~~~
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:219:20: error: request for member 'steps' in something not a structure or union
+  219 |         odeme_akisi.steps=1;
+      |                    ^
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c: At top level:
+/home/ben/Desktop/Oyun-Makinasi/main/ui/ui_events.c:222:28: error: unknown type name 'odeme_akis_t'
+  222 | void odeme_akisini_temizle(odeme_akis_t *veri)
+      |                            ^~~~~~~~~~~~
+cc1: some warnings being treated as errors
+ninja: build stopped: subcommand failed.
