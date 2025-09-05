@@ -34,9 +34,14 @@ void sesli_anlatim(lv_event_t * e)
 	// Your code here
 }
 
-void Buto_Oyun_Baslat(lv_event_t * e)
+void Buton_Oyun_Baslat(lv_event_t * e)
 {
+	printf("Buton_Oyun_Baslat calisti \n");
 	// Your code here
+	
+
+
+
 }
 
 void Hafza_Oyunu_Baslat(lv_event_t * e)

@@ -50,11 +50,11 @@ dependencies:
   espressif/esp_lvgl_port:
     dependencies: []
     source:
-      path: /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_lvgl_port
+      path: C:\Users\Satera\Desktop\Stajyerler_Proje\Oyun-Makinasi\components\espressif__esp_lvgl_port
       type: local
     version: 1.4.0
   espressif/esp_websocket_client:
-    component_hash: d8ccaffac2871dc756bdc08d7ff0bfa2daa7db3d94b0c7bf714b1962efe5e7c9
+    component_hash: ac62982fcf9b266409c2299d2b6b1844122105b35163a3b7f8d0adaa9f7eb989
     dependencies:
     - name: idf
       require: private
@@ -62,17 +62,17 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.2
+    version: 1.5.0
   espressif/esp_wrover_kit:
     dependencies: []
     source:
-      path: /home/ben/Desktop/Oyun-Makinasi/components/espressif__esp_wrover_kit
+      path: C:\Users\Satera\Desktop\Stajyerler_Proje\Oyun-Makinasi\components\espressif__esp_wrover_kit
       type: local
     version: 1.5.0~2
   idf:
     source:
       type: idf
-    version: 5.1.6
+    version: 5.5.0
   lvgl/lvgl:
     component_hash: d7c1ac037ae6e85d94897f807d6e7ba0946a83e720074fc95a4f6241da9f9f53
     dependencies: []
