@@ -12,6 +12,7 @@
 #include "driver/gpio.h"
 #include "esp_log.h"
 #include "esp_heap_caps.h"
+#include "buton_oyunu.h"
 
 #define QUEUE_LENGTH 5
 #define buzzer_PIN 4
@@ -28,20 +29,22 @@ lv_color_t bg_color, fg_color;
 TaskHandle_t buzzer_handle = NULL;
 
 
+TaskHandle_t buton_Handle = NULL;
+
 
 void sesli_anlatim(lv_event_t * e)
 {
 	// Your code here
 }
 
-void Buton_Oyun_Baslat(lv_event_t * e)
+void Buto_Oyun_Baslat(lv_event_t * e)
 {
-	printf("Buton_Oyun_Baslat calisti \n");
-	// Your code here
-	
-
-
-
+  if( buton_Handle == NULL )
+  {
+	printf("buton_oyunu basliyor \n");
+  	xTaskCreate( buton_oyunu, "buton_oyunu", 4069, NULL, 5, &buton_Handle );
+  	configASSERT( buton_Handle );
+  }
 }
 
 void Hafza_Oyunu_Baslat(lv_event_t * e)
@@ -53,3 +56,7 @@ void Donus_Timer_Baslat(lv_event_t * e)
 {
 	// Your code here
 }
+
+
+
+
