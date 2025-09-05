@@ -11,6 +11,7 @@ extern "C" {
 #endif
 
 void Buto_Oyun_Baslat(lv_event_t * e);
+void Oyundan_cik(lv_event_t * e);
 void Hafza_Oyunu_Baslat(lv_event_t * e);
 void Donus_Timer_Baslat(lv_event_t * e);
 

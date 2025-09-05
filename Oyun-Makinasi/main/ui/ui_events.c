@@ -37,6 +37,15 @@ void sesli_anlatim(lv_event_t * e)
 	// Your code here
 }
 
+void Oyundan_cik(lv_event_t * e)
+{
+  if( buton_Handle != NULL )
+  {
+	vTaskDelete(buton_Handle);
+	buton_Handle=NULL;
+  }
+}
+
 void Buto_Oyun_Baslat(lv_event_t * e)
 {
   if( buton_Handle == NULL )

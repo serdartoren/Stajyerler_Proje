@@ -482,6 +482,7 @@ void ui_event_Button4(lv_event_t * e)
     lv_obj_t * target = lv_event_get_target(e);
     if(event_code == LV_EVENT_CLICKED) {
         _ui_screen_change(&ui_Ana_Ekran, LV_SCR_LOAD_ANIM_FADE_ON, 500, 0, &ui_Ana_Ekran_screen_init);
+        Oyundan_cik(e);
     }
 }
 void ui_event_Onay_Ekrani(lv_event_t * e)
